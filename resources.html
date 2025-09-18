@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MindWell Resources</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #111827;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      padding: 5rem 0;
+    }
+
+    h2 {
+      font-size: 2.25rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    p.subtitle {
+      font-size: 1.125rem;
+      color: #6b7280;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 3rem;
+    }
+
+    /* Cards */
+    .card {
+      background: white;
+      border-radius: 0.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      padding: 1.5rem;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .icon-circle {
+      width: 48px;
+      height: 48px;
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .card h3 {
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin: 0.5rem 0;
+    }
+
+    .card p {
+      font-size: 0.875rem;
+      color: #6b7280;
+      margin-bottom: 1rem;
+    }
+
+    button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      border-radius: 0.375rem;
+      border: 1px solid #2563eb;
+      background: white;
+      color: #2563eb;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    button:hover {
+      background: #2563eb;
+      color: white;
+    }
+
+    /* Resource Categories */
+    .resource-grid {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .topics {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem 0;
+    }
+
+    .topics li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    .topic-dot {
+      width: 6px;
+      height: 6px;
+      background: #2563eb;
+      border-radius: 50%;
+    }
+
+    /* Call to Action */
+    .cta-card {
+      background: linear-gradient(135deg,#3b82f6,#06b6d4);
+      color: white;
+      border-radius: 0.5rem;
+      padding: 2rem;
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .cta-card p {
+      color: white;
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    @media(min-width: 640px) {
+      .cta-buttons {
+        flex-direction: row;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section id="resources">
+    <div class="container">
+
+      <!-- Header -->
+      <h2>Mental Health Resources</h2>
+      <p class="subtitle">Comprehensive support materials and tools designed to help you navigate mental health challenges during your academic journey.</p>
+
+      <!-- Quick Access Cards -->
+      <div class="grid-3" style="margin-bottom:3rem;">
+        <div class="card">
+          <div class="icon-circle" style="background:#e0f2fe;">
+            <!-- Clock Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3>Immediate Help</h3>
+          <p>Quick access to crisis resources</p>
+          <button>Get Help Now &rarr;</button>
+        </div>
+
+        <div class="card">
+          <div class="icon-circle" style="background:#d1fae5;">
+            <!-- Shield Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l7 4v6c0 5-3 10-7 12-4-2-7-7-7-12V6l7-4z"/>
+            </svg>
+          </div>
+          <h3>Privacy Protected</h3>
+          <p>All conversations are confidential</p>
+          <button>Learn More &rarr;</button>
+        </div>
+
+        <div class="card">
+          <div class="icon-circle" style="background:#fce7f3;">
+            <!-- Headphones Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#db2777" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+              <rect x="3" y="13" width="4" height="7" rx="2"/>
+              <rect x="17" y="13" width="4" height="7" rx="2"/>
+            </svg>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>Someone is always here to listen</p>
+          <button>Connect Now &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Resource Categories Grid -->
+      <div class="resource-grid">
+        <div class="card">
+          <div class="icon-circle" style="background:#e0f2fe;"><!-- Brain Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a9 9 0 0 0-9 9v3a9 9 0 0 0 18 0v-3a9 9 0 0 0-9-9z"/>
+            </svg>
+          </div>
+          <h3>Anxiety Support</h3>
+          <p>Techniques and resources to manage anxiety and panic attacks</p>
+          <ul class="topics">
+            <li><span class="topic-dot"></span>Breathing exercises</li>
+            <li><span class="topic-dot"></span>Coping strategies</li>
+            <li><span class="topic-dot"></span>Panic attack management</li>
+          </ul>
+          <button>Explore Resources &rarr;</button>
+        </div>
+
+        <div class="card">
+          <div class="icon-circle" style="background:#d1fae5;"><!-- Heart Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#14b8a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.8 4.6c-1.9-1.9-5-1.9-6.9 0L12 6.5l-1.9-1.9c-1.9-1.9-5-1.9-6.9 0s-1.9 5 0 6.9l8.8 8.8 8.8-8.8c1.9-1.9 1.9-5 0-6.9z"/>
+            </svg>
+          </div>
+          <h3>Depression Resources</h3>
+          <p>Understanding and managing depression with professional guidance</p>
+          <ul class="topics">
+            <li><span class="topic-dot"></span>Mood tracking</li>
+            <li><span class="topic-dot"></span>Self-care practices</li>
+            <li><span class="topic-dot"></span>Professional referrals</li>
+          </ul>
+          <button>Explore Resources &rarr;</button>
+        </div>
+
+        <!-- Add more resource cards similarly... -->
+      </div>
+
+      <!-- Call to Action -->
+      <div class="cta-card">
+        <h3>Need Personalized Support?</h3>
+        <p>Our licensed counselors are available to provide one-on-one support tailored to your specific needs and circumstances.</p>
+        <div class="cta-buttons">
+          <button style="background:white;color:#2563eb;">Schedule Appointment</button>
+          <button>Browse All Resources</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>
